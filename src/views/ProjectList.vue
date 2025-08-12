@@ -1,5 +1,5 @@
 <template>
-  <ProjectForm v-if="showForm" :is-edit="isEdit" />
+  <ProjectForm v-if="showForm" :is-edit="isEdit" @close="showForm = false" />
   <div class="custom-container !mb-12">
     <h1 class="text-white px-4 sm:px-0 text-2xl font-light">
       Lista de proyectos
